@@ -8,11 +8,11 @@ StarQuest gives children a clear daily learning routine and gives parents a simp
 
 Visit [StarQuest](https://izszz.cn).
 
-Parent: Password：8j2XEa2mdj5d.
+Parent: Email: demo@izszz.cn Password: 8j2XEa2mdj5d.
 
-Child：Emma (Sixth Grade) PIN：5647.
+Child: Emma (Sixth Grade) PIN: 5647.
 
-Child：Lily (Second Grade) PIN：7828.
+Child: Lily (Second Grade) PIN: 7828.
 
 ## Development direction
 
