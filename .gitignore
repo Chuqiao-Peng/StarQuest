@@ -1,0 +1,16 @@
+# Never publish private application material
+.env
+.env.*
+!.env.example
+secrets/
+production/
+private/
+data/
+*.sqlite
+*.db
+*.log
+
+# Generated local artifacts
+*.tmp
+Thumbs.db
+.DS_Store
