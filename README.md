@@ -10,7 +10,7 @@ Visit [StarQuest](https://izszz.cn).
 
 ## Access
 
-The website is publicly reachable. Sign-in access is reserved for invited demo users; do not publish credentials, PINs, or learner information in this repository.
+The website is publicly reachable. Sign-in access is reserved for invited demo users.
 
 ## Development direction
 
