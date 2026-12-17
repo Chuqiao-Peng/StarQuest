@@ -8,7 +8,7 @@ StarQuest gives children a clear daily learning routine and gives parents a simp
 
 Visit [StarQuest](https://izszz.cn).
 
-Parent: [StarQuest/Parent](demo@izszz.cn)  Password：8j2XEa2mdj5d.
+Parent: Password：8j2XEa2mdj5d.
 
 Child：Emma (Sixth Grade) PIN：5647.
 
